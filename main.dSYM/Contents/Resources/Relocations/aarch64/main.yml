@@ -1,0 +1,15 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     main
+relocations:
+  - { offset: 0x26, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100003C10, symSize: 0x224 }
+  - { offset: 0x4D, size: 0x8, addend: 0x0, symName: _PARTS, symObjAddr: 0x298, symBinAddr: 0x100008000, symSize: 0x0 }
+  - { offset: 0x78, size: 0x8, addend: 0x0, symName: _ASSISTANT_GREETING, symObjAddr: 0x2C0, symBinAddr: 0x100003EEB, symSize: 0x0 }
+  - { offset: 0x99, size: 0x8, addend: 0x0, symName: _ASSISTANT_QUESTION, symObjAddr: 0x2EC, symBinAddr: 0x100003F17, symSize: 0x0 }
+  - { offset: 0xBA, size: 0x8, addend: 0x0, symName: _ASSISTANT_REPLY_POSITIVE, symObjAddr: 0x305, symBinAddr: 0x100003F30, symSize: 0x0 }
+  - { offset: 0xDB, size: 0x8, addend: 0x0, symName: _ASSISTANT_REPLY_NEGATIVE, symObjAddr: 0x32C, symBinAddr: 0x100003F57, symSize: 0x0 }
+  - { offset: 0xFC, size: 0x8, addend: 0x0, symName: _USER_QUESTIONS, symObjAddr: 0x2B0, symBinAddr: 0x100008018, symSize: 0x0 }
+  - { offset: 0x11D, size: 0x8, addend: 0x0, symName: _ASSISTANT_REPLY_NUMBER_OF_PARTS, symObjAddr: 0x364, symBinAddr: 0x100003F8F, symSize: 0x0 }
+  - { offset: 0x13E, size: 0x8, addend: 0x0, symName: _user_asked_a_question, symObjAddr: 0xC35, symBinAddr: 0x100008028, symSize: 0x0 }
+  - { offset: 0x14E, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100003C10, symSize: 0x224 }
+...
